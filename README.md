@@ -127,6 +127,4 @@ alembic upgrade head
 3. Define new routes in `app/routers/`
 4. Update database models and run migrations if necessary
 
-## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
